@@ -2,7 +2,9 @@
 
 Points a **Heroes of Newerth 4.10.1** client at your own server by patching the two server addresses built into `hon_x64.exe`.
 
-CaldavarPatch was written for **Caldavar**, the self-hosted HoN server, but works with any server that speaks the HoN master server protocol.
+CaldavarPatch was written for [**Caldavar**](https://github.com/jxeqoz/Caldavar), the self-hosted HoN server, but works with any server that speaks the HoN master server protocol.
+
+Caldavar builds on **Project KONGOR**, the open-source HoN revival. If this tool helps you, please star their C# projects too: [NEXUS](https://github.com/Project-KONGOR-Open-Source/NEXUS), [COMPEL](https://github.com/Project-KONGOR-Open-Source/COMPEL) and [PK-Server](https://github.com/ProjectKONGOR/PK-Server).
 
 > Heroes of Newerth is the property of its respective owners. CaldavarPatch is not affiliated with them, doesn't contain or distribute any game files, and only modifies the copy of `hon_x64.exe` you point it at.
 
