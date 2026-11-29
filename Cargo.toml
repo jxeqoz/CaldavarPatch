@@ -1,0 +1,16 @@
+[package]
+name = "caldavar-patch"
+version = "0.1.0"
+edition = "2024"
+description = "Points a Heroes of Newerth 4.10.1 client (hon_x64.exe) at a private master server"
+license = "MIT"
+
+[[bin]]
+name = "CaldavarPatch"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+
+[profile.release]
+strip = true
